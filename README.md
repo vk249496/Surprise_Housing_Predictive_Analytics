@@ -40,8 +40,8 @@ Log(Y) = C + 0.391359(x1) + 0.359583(x2) + 0.345160(x3) + 0.318507(x4) + 0.21872
 
 ## Acknowledgements
 Give credit here.
-- This project was executed  by... Prince
+- This project was executed by... Vishal Kumar
 
 
 ## Contact
-Created by [https://www.linkedin.com/in/prince-43314a14a/] - feel free to contact me!
+Created by [vk249496@gmail.com] - feel free to contact me!
